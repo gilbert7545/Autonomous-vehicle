@@ -1,0 +1,17 @@
+
+# M3 – Localization & Mapping
+
+## Team Members
+- Kevin
+- Eric
+- Shyam
+
+## Responsibilities
+- Process GNSS and IMU data.
+- Implement GNSS/IMU sensor fusion.
+- Generate a LiDAR map of the campus segment.
+- Estimate vehicle position and surroundings.
+
+## Progress
+Work not yet documented.
+  
