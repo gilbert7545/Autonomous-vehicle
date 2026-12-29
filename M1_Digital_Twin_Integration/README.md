@@ -1,17 +1,21 @@
+# M1 — Digital Twin & Integration
 
-# M1 – Digital Twin & Integration
+## Team members
 
-## Team Members
 - Jefin Jaison
-- Jefin James
-- Gilbert
+- Jefin Jans
+- Gilbert Franco
 
-## Responsibilities
-- Create the campus environment in Gazebo.
-- Set up the ROS workspace.
-- Develop interfaces between modules.
-- Test simulation and module communication.
+## Scope
 
-## Progress
-Work not yet documented.
-  
+Campus world, simulator setup and integration between modules.
+
+## Current demo
+
+The Windows launcher opens the CARLA campus scene and live campus map. The OpenDRIVE road network, campus assets, vehicle and mission run together in the packaged demo.
+
+## Evidence
+
+- [Rendered campus overview](../simulator/rajagiri/evidence/01-route-aerial.png)
+- [Full simulator gallery and recorded checks](../simulator/rajagiri/evidence/README.md)
+- [Implementation and evidence in PR #1](https://github.com/gilbert7545/Autonomous-vehicle/pull/1)
